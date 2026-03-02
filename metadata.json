@@ -1,0 +1,8 @@
+{
+  "name": "gribouil studio series",
+  "description": "Studio de production d'animation avec système de Liens Incassables (Neural Hive), Soudures Séquentielles et Chaînes de Justification Narrative.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
